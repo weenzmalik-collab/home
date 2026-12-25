@@ -1,0 +1,6 @@
+{
+  "name": "Rumah Minimalis 6×10m 3D",
+  "description": "Interactive 3D architectural viewer for a 1-story 6.00 m × 10.00 m modern minimalist house with roof-off cutaway, camera presets, real-time solar lighting, and Android Kotlin/Compose project source.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

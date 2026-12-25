@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <rect width="512" height="512" rx="108" fill="#141619"/>
+  <!-- Minimalist single-pitch roof -->
+  <polygon points="88,186 424,218 424,244 88,214" fill="#2B2D30"/>
+  <polygon points="88,186 424,218 424,224 88,194" fill="#C9A46B"/>
+  <!-- Carport frame left -->
+  <rect x="104" y="218" width="152" height="196" rx="4" fill="#C8C3BA"/>
+  <rect x="122" y="246" width="116" height="168" fill="#1D2025"/>
+  <!-- Living & Bedroom right facade -->
+  <rect x="256" y="226" width="152" height="188" rx="4" fill="#F5F3EF"/>
+  <!-- Teak vertical slats flanking enlarged window -->
+  <rect x="270" y="256" width="10" height="114" fill="#A56F44"/>
+  <rect x="285" y="256" width="10" height="114" fill="#A56F44"/>
+  <rect x="374" y="256" width="10" height="114" fill="#A56F44"/>
+  <rect x="389" y="256" width="10" height="114" fill="#A56F44"/>
+  <!-- Large panoramic reflective window -->
+  <rect x="301" y="256" width="67" height="114" fill="#2B2D30"/>
+  <rect x="306" y="261" width="57" height="104" fill="#B8D9EA"/>
+  <rect x="333" y="261" width="4" height="104" fill="#2B2D30"/>
+  <!-- Ground plinth -->
+  <rect x="82" y="410" width="348" height="16" rx="4" fill="#D5D2CB"/>
+</svg>
